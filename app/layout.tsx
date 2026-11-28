@@ -13,22 +13,20 @@ const geistMono = Geist_Mono({
 });
 
 const siteUrl = "https://tahrirai.uz";
-const siteTitle = "Tahrir AI (TahrirAi) — O‘zbek imlo tekshiruvi va DOCX";
+const siteTitle = "Tahrir AI";
 const siteDescription =
-  "Tahrir AI (TAHRIR.AI, TahrirAi) — o‘zbek tilidagi matn va Word DOCX hujjatlari uchun imlo tekshiruvi, kirill-lotin transliteratsiyasi va fayl konverteri.";
+  "Tahrir AI — o‘zbek tilidagi matn va Word DOCX hujjatlari uchun imlo tekshiruvi, kirill-lotin transliteratsiyasi va fayl konverteri.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: siteTitle,
-    template: "%s | TAHRIR.AI",
+    template: "%s | Tahrir AI",
   },
-  applicationName: "TAHRIR.AI",
+  applicationName: siteTitle,
   description: siteDescription,
   keywords: [
-    "TahrirAi",
     "Tahrir AI",
-    "TAHRIR.AI",
     "tahrirai.uz",
     "o‘zbek imlo tekshiruvi",
     "imlo tahrirchi",
@@ -57,7 +55,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "uz_UZ",
     url: siteUrl,
-    siteName: "TAHRIR.AI",
+    siteName: siteTitle,
     title: siteTitle,
     description: siteDescription,
   },
@@ -76,16 +74,14 @@ const structuredData = {
       "@type": "WebSite",
       "@id": siteUrl + "/#website",
       url: siteUrl + "/",
-      name: "TAHRIR.AI",
-      alternateName: ["Tahrir AI", "TahrirAi", "TAHRIRAI", "TAHRIR.AI"],
+      name: siteTitle,
       description: siteDescription,
       inLanguage: "uz",
     },
     {
       "@type": "WebApplication",
       "@id": siteUrl + "/#app",
-      name: "TAHRIR.AI",
-      alternateName: ["TahrirAi", "Tahrir AI"],
+      name: siteTitle,
       url: siteUrl + "/",
       description: siteDescription,
       applicationCategory: "UtilitiesApplication",

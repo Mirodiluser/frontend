@@ -1068,7 +1068,7 @@ export default function Home() {
           transition={{ duration: 0.6 }}
         >
           <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.20em] text-[var(--gold-text)]">
-            TAHRIR.AI (Tahrir AI) — o‘zbek matnlari uchun onlayn vositalar
+            Tahrir AI — o‘zbek matnlari uchun onlayn vositalar
           </p>
           <h1 className="tahrir-hero text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[var(--text-main)] max-w-3xl mx-auto leading-tight">
             {['Mukammal','grammatika'].map((word,i)=>(
@@ -1087,7 +1087,7 @@ export default function Home() {
               href="/about"
               className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-[#FBE5C2]/80 bg-[linear-gradient(135deg,#F9E8CD_0%,#E7BF8E_54%,#CD975B_100%)] px-5 py-2.5 text-sm font-bold tracking-[0.01em] text-[#3F2618] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_8px_24px_rgba(44,21,8,0.23),0_0_18px_rgba(242,193,126,0.2)] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[#FFF5E0] hover:brightness-110 hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.95),0_12px_30px_rgba(44,21,8,0.28),0_0_24px_rgba(249,205,143,0.42)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFE5BC]"
             >
-              <span>TAHRIR.AI (TahrirAi) haqida</span>
+              <span>Tahrir AI haqida</span>
               <ArrowRight size={16} aria-hidden="true" className="shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
             </Link>
           </div>
@@ -1103,7 +1103,7 @@ export default function Home() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="flex justify-center"
         >
-          <div data-guide="tabs" role="tablist" aria-label="TAHRIR.AI vositalari" className="tahrir-tabs p-1.5 rounded-2xl flex flex-wrap gap-1">
+          <div data-guide="tabs" role="tablist" aria-label="Tahrir AI vositalari" className="tahrir-tabs p-1.5 rounded-2xl flex flex-wrap gap-1">
             {[
               { id: 'translit', label: 'Kirill ↔ Latin', icon: RefreshCw, badge: 'Cheksiz' },
               { id: 'corrector', label: 'Imlo Tahrirchi', icon: Sparkles, badge: 'AI Pro' },

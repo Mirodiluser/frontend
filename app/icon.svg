@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <title>Tahrir AI</title>
+  <defs>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#75432A"/>
+      <stop offset=".55" stop-color="#4A291C"/>
+      <stop offset="1" stop-color="#29180F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF1CC"/>
+      <stop offset=".48" stop-color="#E8C080"/>
+      <stop offset="1" stop-color="#B77A3B"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="190" height="190" rx="43" fill="url(#bronze)"/>
+  <rect x="4" y="4" width="184" height="184" rx="40" fill="none" stroke="#D9A76C" stroke-opacity=".65" stroke-width="3"/>
+  <path d="M155 27C124 27 93 40 74 62C58 80 52 101 54 128L35 154C32 158 33 162 37 164C41 166 44 164 47 160L69 135C96 137 121 125 138 104C155 83 163 56 155 27Z" fill="url(#gold)"/>
+  <path d="M49 145L132 51M78 112L108 109M97 90L125 87M78 112L76 86M99 89L97 67" fill="none" stroke="#563220" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

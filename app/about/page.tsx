@@ -3,12 +3,12 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, FileCheck2, FileText, Languages, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "TahrirAi haqida — o‘zbek matnlari uchun AI imlo va DOCX vositalari",
+  title: "Tahrir AI haqida — o‘zbek matnlari uchun AI imlo va DOCX vositalari",
   description:
-    "TAHRIR.AI (TahrirAi) nima? O‘zbek tilidagi imlo xatolarini tekshirish, Kirill ↔ Lotin transliteratsiyasi, DOCX hujjatlar bilan ishlash va fayllarni konvertatsiya qilish haqida.",
+    "Tahrir AI nima? O‘zbek tilidagi imlo xatolarini tekshirish, Kirill ↔ Lotin transliteratsiyasi, DOCX hujjatlar bilan ishlash va fayllarni konvertatsiya qilish haqida.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "TahrirAi haqida | TAHRIR.AI",
+    title: "Tahrir AI haqida",
     description:
       "O‘zbek tili va Word DOCX hujjatlari uchun imlo tekshiruvi, Kirill–Lotin transliteratsiyasi hamda fayl konverteri.",
     url: "https://tahrirai.uz/about",
@@ -44,7 +44,7 @@ export default function AboutTahrirAi() {
       <div className="mx-auto max-w-[980px]">
         <nav aria-label="Navigatsiya" className="flex flex-wrap items-center justify-between gap-3">
           <Link href="/" className="font-serif text-2xl font-bold tracking-wide text-[#F5D4A2]">
-            TAHRIR.AI
+            Tahrir AI
           </Link>
           <Link href="/" className="inline-flex items-center gap-2 rounded-xl border border-[#EDC08C]/35 bg-white/[0.06] px-4 py-2.5 text-sm font-semibold text-[#F7DEC0] transition hover:bg-white/[0.13]">
             <ArrowLeft size={16} aria-hidden="true" /> Bosh sahifa
@@ -53,25 +53,25 @@ export default function AboutTahrirAi() {
 
         <header className="mt-14 max-w-[790px] sm:mt-20">
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#F4C58B]">
-            TahrirAi · O‘zbek tili texnologiyalari
+            Tahrir AI · O‘zbek tili texnologiyalari
           </p>
           <h1 className="mt-5 font-serif text-4xl font-bold leading-tight tracking-tight text-[#FFF0DC] sm:text-6xl">
-            TAHRIR.AI — o‘zbek matnlari uchun onlayn yordamchi
+            Tahrir AI — o‘zbek matnlari uchun onlayn yordamchi
           </h1>
           <p className="mt-6 text-base leading-8 text-[#F1D8BB] sm:text-lg">
-            <strong>TahrirAi</strong> (TAHRIR.AI yoki Tahrir AI) — o‘zbekcha matn va
+            <strong>Tahrir AI</strong> — o‘zbekcha matn va
             Word DOCX hujjatlari bilan ishlashga mo‘ljallangan veb-platforma.
             Unda <strong>Kirill ↔ Lotin</strong> transliteratsiyasi,{" "}
             <strong>Imlo Tahrirchi</strong>, <strong>DOCX Transliteration PRO</strong>{" "}
             va <strong>Fayl Konverter</strong> vositalari jamlangan.
           </p>
           <Link href="/" className="mt-8 inline-flex items-center gap-3 rounded-2xl border border-[#FFE4B8]/65 bg-[linear-gradient(145deg,#E6B886,#A86B3D_65%,#80502F)] px-6 py-3.5 text-sm font-bold text-[#2C190E] shadow-[inset_0_1px_0_#FFF0D3,0_12px_28px_rgba(22,9,3,.2)] transition hover:brightness-110">
-            TahrirAi vositalarini ochish <ArrowRight size={17} aria-hidden="true"/>
+            Tahrir AI vositalarini ochish <ArrowRight size={17} aria-hidden="true"/>
           </Link>
         </header>
 
         <section className="mt-16 sm:mt-20" aria-labelledby="feature-title">
-          <h2 id="feature-title" className="font-serif text-3xl font-bold">TAHRIR.AI imkoniyatlari</h2>
+          <h2 id="feature-title" className="font-serif text-3xl font-bold">Tahrir AI imkoniyatlari</h2>
           <p className="mt-2 max-w-xl text-sm leading-7 text-[#DEBC9B]">
             O‘qituvchilar, talabalar, tadqiqotchilar va o‘zbek tilida hujjat tayyorlovchilar uchun vositalar.
           </p>
@@ -114,16 +114,16 @@ export default function AboutTahrirAi() {
           <h2 id="questions-title" className="font-serif text-3xl font-bold">Ko‘p beriladigan savollar</h2>
           <dl className="mt-7 space-y-7">
             <div>
-              <dt className="text-base font-bold text-[#FFE7C6]">TahrirAi nima?</dt>
+              <dt className="text-base font-bold text-[#FFE7C6]">Tahrir AI nima?</dt>
               <dd className="mt-2 text-sm leading-7 text-[#E8C6A6]">
-                TahrirAi — o‘zbek matnlarining imlosini tekshirish, kirill va lotin yozuvlari o‘rtasida o‘girish va DOCX fayllari bilan ishlash uchun onlayn platforma.
+                Tahrir AI — o‘zbek matnlarining imlosini tekshirish, kirill va lotin yozuvlari o‘rtasida o‘girish va DOCX fayllari bilan ishlash uchun onlayn platforma.
               </dd>
             </div>
             <div>
               <dt className="text-base font-bold text-[#FFE7C6]">Tahrir AI saytining manzili qanday?</dt>
               <dd className="mt-2 text-sm leading-7 text-[#E8C6A6]">
                 Platformaning asosiy manzili <Link className="font-semibold text-[#F9D19B] underline underline-offset-4" href="/">tahrirai.uz</Link>.
-                Qidiruvda TahrirAi, Tahrir AI yoki TAHRIR.AI deb yozishingiz mumkin.
+                Qidiruvda Tahrir AI deb yozishingiz mumkin.
               </dd>
             </div>
             <div>
@@ -144,7 +144,7 @@ export default function AboutTahrirAi() {
           </dl>
         </section>
         <footer className="mt-12 border-t border-[#ECC08B]/20 pt-6 text-sm text-[#DBB68E]">
-          <Link href="/" className="font-semibold text-[#F2CD9F] hover:underline">TAHRIR.AI — Bosh sahifa</Link>
+          <Link href="/" className="font-semibold text-[#F2CD9F] hover:underline">Tahrir AI — Bosh sahifa</Link>
           <span className="mx-3" aria-hidden="true">·</span>
           <span>O‘zbek matnlari va Word hujjatlari uchun vositalar</span>
         </footer>
