@@ -127,10 +127,9 @@ export default function AboutTahrirAi() {
               </dd>
             </div>
             <div>
-              <dt className="text-base font-bold text-[#FFE7C6]">DOCX hujjatlar uchun tekshirish pullikmi?</dt>
+              <dt className="text-base font-bold text-[#FFE7C6]">DOCX hujjatni qanday yuklash mumkin?</dt>
               <dd className="mt-2 text-sm leading-7 text-[#E8C6A6]">
-                Ayrim DOCX xizmatlari soʻmda hisoblanadi. Aniq narx hujjat tanlangach,
-                ish boshlanishidan oldin koʻrsatiladi.
+                Kerakli vositani tanlang, Word hujjatingizni yuklang va natijani DOCX shaklida oling.
               </dd>
             </div>
             <div>
