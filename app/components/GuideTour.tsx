@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { CSSProperties, MouseEvent as ReactMouseEvent } from 'react';
 import type { LucideIcon } from 'lucide-react';
-import { ArrowRight, Check, Wallet, ShieldCheck, Feather, FileText, FileType, RefreshCw, Sparkles, X } from 'lucide-react';
+import { ArrowRight, Check, Wallet, ShieldCheck, Feather, FileText, FileType, RefreshCw, Sparkles, X, Gift } from 'lucide-react';
 import { GUIDE_CSS } from './guideStyles';
 import { DEMOS } from './GuideDemos';
 
@@ -64,7 +64,7 @@ export const GUIDE_STEPS: Step[] = [
     bullets: [
       'Kirill → Lotin yoki Lotin → Kirill yoʻnalishini tanlang',
       '25 MB gacha boʻlgan .DOCX faylni shu yerga yuklang',
-      'Toʻlov shaxsiy hisobingizdagi soʻm balansidan amalga oshiriladi',
+      'Hujjatni oʻgirishni boshlang va tayyor DOCX faylni yuklab oling',
       'Fayl yuborilishi yakunlanmasa, balansdan mablagʻ yechilmaydi',
     ],
   },
@@ -77,7 +77,7 @@ export const GUIDE_STEPS: Step[] = [
     text: 'Dissertatsiya, maqola va referatingizdagi imlo xatolarini topadi.',
     bullets: [
       'Faqat Word (.DOCX) fayli qabul qilinadi',
-      'Sahifalar soni avtomatik hisoblanadi va xizmat narxi koʻrsatiladi',
+      'Fayl yuklangach, “Tekshirishni boshlash” tugmasini bosing',
       'Xato soʻzlar hujjatda sariq rang bilan belgilanadi',
       'Hujjatning qolgan qismi oʻzgarmaydi, tayyor faylni yuklab olasiz',
     ],
@@ -100,11 +100,11 @@ export const GUIDE_STEPS: Step[] = [
     target: 'account',
     icon: Wallet,
     title: 'Hisob va balans',
-    text: 'Imlo Tahrirchi va DOCX Transliteration PRO xizmatlari soʻmda hisoblanadi. Hisobingizni shu yerdan toʻldirasiz.',
+    text: 'Shaxsiy hisobingiz orqali xizmatlardan foydalanasiz va balansingizni boshqarasiz.',
     bullets: [
       '“Kirish” orqali hisobingizga kirasiz yoki roʻyxatdan oʻtasiz',
       '“Hisobni toʻldirish” boʻlimida kerakli summani kiriting',
-      'Buyurtma 5 daqiqa amal qiladi. Aynan koʻrsatilgan summani toʻlang',
+      'Buyurtma 30 daqiqa amal qiladi. Toʻlovni koʻrsatilgan tartibda amalga oshiring',
       'Toʻlov tasdiqlangach, mablagʻ soʻmdagi balansingizga qoʻshiladi',
     ],
   },
@@ -614,6 +614,12 @@ export default function GuideTour({ onClose, onTabChange }: GuideTourProps) {
                     </div>
                   </div>
                 ) : <p className="tg-p" aria-live="polite"><Words text={step.text} base={200} step={22} /></p>}
+                {process.env.NEXT_PUBLIC_UZS_WALLET_ENABLED === 'true' && (step.id === 'account' || step.id === 'docxpro') && (
+                  <div className="tg-welcome-note">
+                    {step.id === 'account' ? <Gift size={17} strokeWidth={1.9}/> : <Check size={17} strokeWidth={2.1}/>}
+                    <span>{step.id === 'account' ? 'Yangi foydalanuvchilarga 5 000 soʻm sovgʻa' : '15 sahifagacha bepul'}</span>
+                  </div>
+                )}
                 {step.bullets && (
                   <ul className="tg-ul">
                     {step.bullets.map((b, i) => (

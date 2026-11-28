@@ -37,6 +37,7 @@ import {
   Info,
   Clock,
   PartyPopper,
+  Gift,
 } from 'lucide-react';
 import FlexibleCoinOffer, {type FlexibleCoinQuote} from './components/FlexibleCoinOffer';
 import PaymentQrMethods from './components/PaymentQrMethods';
@@ -800,7 +801,7 @@ export default function Home() {
         a.remove();
         setTimeout(() => window.URL.revokeObjectURL(url), 1000);
 
-        addToast('success', 'Tayyor!', 'Hujjat muvaffaqiyatli tahrirlandi. Narxi: '+(UZS_WALLET_MODE?pageInfo.pages*400+' soʻm':pageInfo.requiredCoins+' tanga')+'.');
+        addToast('success', 'Tayyor!', 'Hujjat muvaffaqiyatli tahrirlandi.');
         await loadUserWallet();
       } else {
         const errorData = await res.json().catch(() => ({}));
@@ -1031,6 +1032,26 @@ export default function Home() {
                 </div>
               </>
             ) : (
+              <div className="relative flex items-center gap-2">
+                {UZS_WALLET_MODE && (
+                  <motion.button
+                    type="button"
+                    data-guide="welcome-gift"
+                    aria-label="Roʻyxatdan oʻting va 5 000 soʻm sovgʻa oling"
+                    onClick={() => { setAuthMode('register'); setShowAuthModal(true); }}
+                    animate={reduceMotion ? undefined : { y: [0, -3, 0] }}
+                    transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
+                    className="absolute right-0 top-[calc(100%+15px)] z-50 flex w-max max-w-[250px] items-center gap-2 rounded-full border border-[#B3CBA5] bg-gradient-to-br from-[#F7F9E9] via-[#E4EED5] to-[#CADFBE] px-3 py-2 text-left text-[#31573D] shadow-[0_8px_24px_rgba(38,65,38,0.18),inset_0_1px_0_rgba(255,255,255,0.95)] transition-[box-shadow,filter] hover:brightness-105 hover:shadow-[0_10px_26px_rgba(38,65,38,0.26)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#A8C79A] lg:static lg:max-w-none"
+                  >
+                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-[#ACC59E] bg-gradient-to-br from-[#F7F9E7] to-[#B6D3A7]">
+                      <Gift size={15} strokeWidth={1.9} />
+                    </span>
+                    <span className="leading-tight">
+                      <span className="block text-[10px] font-semibold">Roʻyxatdan oʻting</span>
+                      <span className="block whitespace-nowrap text-xs font-extrabold">5 000 soʻm sovgʻa</span>
+                    </span>
+                  </motion.button>
+                )}
               <motion.button 
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
@@ -1041,6 +1062,7 @@ export default function Home() {
                 <LogIn className="w-3.5 h-3.5 text-[var(--accent)]" />
                 <span className="hidden min-[430px]:inline">Kirish</span>
               </motion.button>
+              </div>
             )}
 
             <motion.button 
@@ -1293,7 +1315,6 @@ export default function Home() {
                       <FileText className="w-4 h-4 text-[var(--accent)]" />
                       Hujjatni tahrir qilish (Dissertatsiya, Maqola, Referat)
                     </h3>
-                    <span className="text-xs text-[var(--text-muted)]">{UZS_WALLET_MODE?'1 sahifa = 400 soʻm':'1 sahifa = 1 tanga'}</span>
                   </div>
 
                   <div
