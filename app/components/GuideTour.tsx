@@ -76,7 +76,8 @@ export const GUIDE_STEPS: Step[] = [
     title: 'Imlo Tahrirchi',
     text: 'Dissertatsiya, maqola va referatingizdagi imlo xatolarini topadi.',
     bullets: [
-      'Faqat Word (.DOCX) fayli qabul qilinadi',
+      'Word (.DOCX) fayli: 150 000 tagacha soʻz',
+      'Sahifalar hujjatning haqiqiy maketi boʻyicha hisoblanadi',
       'Fayl yuklangach, “Tekshirishni boshlash” tugmasini bosing',
       'Xato soʻzlar hujjatda sariq rang bilan belgilanadi',
       'Hujjatning qolgan qismi oʻzgarmaydi, tayyor faylni yuklab olasiz',
