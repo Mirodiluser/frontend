@@ -175,7 +175,7 @@ export default function Home() {
     { id: 'pkg_1200', amount: 1000, bonus: 150, priceUzs: '309 900 soʻm', priceUsd: '$26.25', numericPrice: 309900, badge: '👑 VIP Cheksiz (-25%)', iconType: 'vip' },
   ];
 
-  const [pageInfo, setPageInfo] = useState<{ pages: number; requiredCoins: number; processingMode?: 'instant' | 'background' } | null>(null);
+  const [pageInfo, setPageInfo] = useState<{ pages: number; words?: number; requiredCoins: number; processingMode?: 'instant' | 'background' } | null>(null);
   const [spellJob, setSpellJob] = useState<{id:string; filename:string;status:'queued'|'processing'|'ready'|'downloading'|'failed';progress:number;error?:string;warning?:string;unverifiedWords?:number}|null>(null);
   const [isCountingPages, setIsCountingPages] = useState(false);
 
@@ -638,7 +638,7 @@ export default function Home() {
 
     const fetchQuote = async () => {
       const controller = new AbortController();
-      const timeout = window.setTimeout(() => controller.abort(), 22000);
+      const timeout = window.setTimeout(() => controller.abort(), 300000);
       try {
         return await fetch(`${API_URL}/api/count-pages`, {
           method: 'POST',
@@ -668,7 +668,7 @@ export default function Home() {
         addToast('warning', 'Fayl qabul qilinmadi', message);
         return;
       }
-      setPageInfo({ pages: data.pages, requiredCoins: data.requiredCoins,
+      setPageInfo({ pages: data.pages, words: Number.isSafeInteger(data.words) ? data.words : undefined, requiredCoins: data.requiredCoins,
         processingMode: data.processingMode === 'background' ? 'background' : 'instant' });
       setFileFormatError('');
     } catch {
@@ -766,9 +766,9 @@ export default function Home() {
     const formData = new FormData();
     formData.append('document', file);
 
+    formData.append('expectedCoins',String(pageInfo.requiredCoins));
     try {
       if (pageInfo.processingMode === 'background') {
-        formData.append('expectedCoins',String(pageInfo.requiredCoins));
         const res=await authFetch(`${API_URL}/api/check-file/jobs`,{
           method:'POST',body:formData
         });
@@ -1368,12 +1368,14 @@ export default function Home() {
                         {isCountingPages ? (
                           <div className="flex items-center gap-2 text-xs text-[var(--text-muted)]">
                             <Loader2 className="w-3 h-3 animate-spin text-[var(--accent)]" />
-                            <span>Sahifalar soni hisoblanmoqda...</span>
+                            <span>Hujjat sahifalari va soʻzlari hisoblanmoqda...</span>
                           </div>
                         ) : pageInfo && (
                           <div className="flex flex-col items-center gap-2">
                             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[#C79A3E]/10 border border-[#C79A3E]/30 text-xs text-[var(--gold-text)] font-medium">
-                              <span>💰 Narxi: <b>{UZS_WALLET_MODE?formatPrice(pageInfo.pages*400)+' soʻm':pageInfo.requiredCoins+' tanga'}</b></span>
+                              <span>{formatPrice(pageInfo.pages)} sahifa{pageInfo.words!==undefined?` · ${formatPrice(pageInfo.words)} ta soʻz`:''}</span>
+                              <span className="h-3 w-px bg-current opacity-20" aria-hidden="true" />
+                              <span>Narxi: <b>{UZS_WALLET_MODE?formatPrice(pageInfo.pages*400)+' soʻm':pageInfo.requiredCoins+' tanga'}</b></span>
                             </div>
                             {pageInfo.processingMode==='background'&&
                               <p className="text-xs font-medium text-[#765339]">
