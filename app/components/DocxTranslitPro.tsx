@@ -131,16 +131,20 @@ export default function DocxTranslitPro({apiUrl,loggedIn,coins,openLogin,openSho
 
   return (
     <section className="tahrir-docxpro mt-6 text-left" aria-label="DOCX Transliteration PRO">
-      <div className="tahrir-docxpro-heading">
+      <div className="tahrir-docxpro-heading max-sm:flex-wrap">
         <span className="tahrir-docxpro-mark"><FileText size={24} strokeWidth={1.65}/></span>
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0 flex-1 max-sm:basis-[calc(100%-70px)]">
           <div className="flex items-center gap-2 flex-wrap">
             <h3 className="text-lg sm:text-xl font-serif font-bold">DOCX Transliteration PRO</h3>
             <span className="tahrir-docxpro-badge"><Sparkles size={12}/> Premium</span>
           </div>
           <p className="text-sm mt-1">Kirill ↔ Lotin: Word hujjatining shriftlari, jadvallari va tuzilishini saqlagan holda</p>
-          {UZS_MODE&&<p className="text-xs mt-1">15 sahifagacha bepul. 16 sahifadan boshlab barcha sahifalar uchun 300 soʻm/sahifa.</p>}
         </div>
+        {UZS_MODE && (
+          <span className="ml-auto inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-[#B4CBA5] bg-gradient-to-br from-[#F5F8E9] to-[#D5E7C8] px-3 py-2 text-xs font-bold text-[#365D3D] shadow-[inset_0_1px_0_rgba(255,255,255,.95),0_3px_10px_rgba(52,84,47,.09)] max-sm:ml-[65px] max-sm:mr-auto">
+            <CheckCircle2 size={15} strokeWidth={1.8}/> 15 sahifagacha bepul
+          </span>
+        )}
       </div>
 
       <div className="tahrir-docxpro-body">

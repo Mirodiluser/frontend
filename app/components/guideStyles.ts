@@ -411,4 +411,9 @@ box-shadow:0 0 0 13px rgba(219,173,86,.09),0 0 0 27px rgba(219,173,86,.045);anim
 .tg-d-privacy-label{font-size:10px;letter-spacing:.22em;font-weight:800;color:#8d642d}
 @keyframes tg-privacy-pulse{0%,100%{transform:scale(.95);opacity:.65}50%{transform:scale(1.08);opacity:1}}
 @media(prefers-reduced-motion:reduce){.tg-d-privacy-ring,.tg-d-privacy-shield{animation:none!important}}
+
+.tg-welcome-note{display:flex;align-items:center;gap:9px;width:fit-content;max-width:100%;margin:10px 0 12px;padding:9px 13px;border-radius:999px;border:1px solid #afc79d;color:#31573d;background:linear-gradient(130deg,#f7f9e9,#d5e7c8);font-size:12px;font-weight:750;line-height:1.45;box-shadow:inset 0 1px rgba(255,255,255,.94),0 4px 14px rgba(48,78,42,.10);animation:tg-note-in .55s .22s both cubic-bezier(.22,1,.36,1)}
+.tg-welcome-note svg{flex-shrink:0}
+@keyframes tg-note-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.tg-welcome-note{animation:none}}
 `;

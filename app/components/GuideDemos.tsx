@@ -91,8 +91,8 @@ export function DocxProDemo() {
           <span>Kirill ↔ Lotin</span>
         </div>
         <div className="tg-d-pro-price">
-          <Wallet size={15} strokeWidth={2} />
-          <span>Balans orqali</span>
+          <Check size={15} strokeWidth={2} />
+          <span>DOCX tayyor</span>
         </div>
         <small className="tg-d-pro-example">namuna</small>
       </div>
